@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T15:28:21+00:00",
+ "atualizado_em": "2026-12-20T15:51:21+00:00",
  "ultima": {
   "data": "2026-12-20",
   "horario": "11h43",
@@ -7,11 +7,22 @@
   "titulo": "Arsenal x United",
   "resultado": "publicado",
   "erro": "",
-  "permalink": "https://www.instagram.com/reel/DhLOTF5zEAw/",
+  "permalink": "https://www.instagram.com/reel/DhLQ8lugSaX/",
   "capa_usada": true,
-  "registrado_em": "2026-12-20T15:28:21+00:00"
+  "registrado_em": "2026-12-20T15:51:21+00:00"
  },
  "tentativas": [
+  {
+   "data": "2026-12-20",
+   "horario": "11h43",
+   "episodio": "2026-12-20_1143_arsenal_x_united",
+   "titulo": "Arsenal x United",
+   "resultado": "publicado",
+   "erro": "",
+   "permalink": "https://www.instagram.com/reel/DhLQ8lugSaX/",
+   "capa_usada": true,
+   "registrado_em": "2026-12-20T15:51:21+00:00"
+  },
   {
    "data": "2026-12-20",
    "horario": "11h43",
