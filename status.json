@@ -1,17 +1,28 @@
 {
- "atualizado_em": "2026-12-23T14:58:37+00:00",
+ "atualizado_em": "2026-12-23T21:55:07+00:00",
  "ultima": {
   "data": "2026-12-23",
-  "horario": "11h43",
-  "episodio": "2026-12-23_1143_brasileiros_na_europa",
-  "titulo": "Brasileiros na Europa",
+  "horario": "18h47",
+  "episodio": "2026-12-23_1847_haaland_do_brasileirao",
+  "titulo": "O Haaland do Brasileirão",
   "resultado": "publicado",
   "erro": "",
-  "permalink": "https://www.instagram.com/reel/DhS5N1xA6Bl/",
+  "permalink": "https://www.instagram.com/reel/DhTo7vqJvFH/",
   "capa_usada": true,
-  "registrado_em": "2026-12-23T14:58:37+00:00"
+  "registrado_em": "2026-12-23T21:55:07+00:00"
  },
  "tentativas": [
+  {
+   "data": "2026-12-23",
+   "horario": "18h47",
+   "episodio": "2026-12-23_1847_haaland_do_brasileirao",
+   "titulo": "O Haaland do Brasileirão",
+   "resultado": "publicado",
+   "erro": "",
+   "permalink": "https://www.instagram.com/reel/DhTo7vqJvFH/",
+   "capa_usada": true,
+   "registrado_em": "2026-12-23T21:55:07+00:00"
+  },
   {
    "data": "2026-12-23",
    "horario": "11h43",
