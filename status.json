@@ -1,17 +1,28 @@
 {
- "atualizado_em": "2026-12-22T21:55:30+00:00",
+ "atualizado_em": "2026-12-23T14:58:37+00:00",
  "ultima": {
-  "data": "2026-12-22",
-  "horario": "18h47",
-  "episodio": "2026-12-22_1847_bola_parada_premier",
-  "titulo": "Reis da bola parada",
+  "data": "2026-12-23",
+  "horario": "11h43",
+  "episodio": "2026-12-23_1143_brasileiros_na_europa",
+  "titulo": "Brasileiros na Europa",
   "resultado": "publicado",
   "erro": "",
-  "permalink": "https://www.instagram.com/reel/DhRELoFOM7p/",
+  "permalink": "https://www.instagram.com/reel/DhS5N1xA6Bl/",
   "capa_usada": true,
-  "registrado_em": "2026-12-22T21:55:30+00:00"
+  "registrado_em": "2026-12-23T14:58:37+00:00"
  },
  "tentativas": [
+  {
+   "data": "2026-12-23",
+   "horario": "11h43",
+   "episodio": "2026-12-23_1143_brasileiros_na_europa",
+   "titulo": "Brasileiros na Europa",
+   "resultado": "publicado",
+   "erro": "",
+   "permalink": "https://www.instagram.com/reel/DhS5N1xA6Bl/",
+   "capa_usada": true,
+   "registrado_em": "2026-12-23T14:58:37+00:00"
+  },
   {
    "data": "2026-12-22",
    "horario": "18h47",
