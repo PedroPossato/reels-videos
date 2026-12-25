@@ -1,17 +1,28 @@
 {
- "atualizado_em": "2026-12-24T22:58:41+00:00",
+ "atualizado_em": "2026-12-25T01:54:41+00:00",
  "ultima": {
   "data": "2026-12-24",
-  "horario": "18h47",
-  "episodio": "2026-12-24_1847_newcastle_x_city",
-  "titulo": "Newcastle x City",
-  "resultado": "publicado",
-  "erro": "",
-  "permalink": "https://www.instagram.com/reel/DhWVAXcqL8a/",
-  "capa_usada": true,
-  "registrado_em": "2026-12-24T22:58:41+00:00"
+  "horario": "11h43",
+  "episodio": "2026-12-24_1143_futecard_v4",
+  "titulo": "FuteCard",
+  "resultado": "ensaio",
+  "erro": "não publicado: PUBLICAR ligado = True; aprovados no horário = 0",
+  "permalink": null,
+  "capa_usada": false,
+  "registrado_em": "2026-12-25T01:54:41+00:00"
  },
  "tentativas": [
+  {
+   "data": "2026-12-24",
+   "horario": "11h43",
+   "episodio": "2026-12-24_1143_futecard_v4",
+   "titulo": "FuteCard",
+   "resultado": "ensaio",
+   "erro": "não publicado: PUBLICAR ligado = True; aprovados no horário = 0",
+   "permalink": null,
+   "capa_usada": false,
+   "registrado_em": "2026-12-25T01:54:41+00:00"
+  },
   {
    "data": "2026-12-24",
    "horario": "18h47",
