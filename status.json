@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T02:31:13+00:00",
+ "atualizado_em": "2026-12-25T02:47:47+00:00",
  "ultima": {
   "data": "2026-12-24",
   "horario": "11h43",
@@ -9,9 +9,20 @@
   "erro": "não publicado: PUBLICAR ligado = True; aprovados no horário = 0",
   "permalink": null,
   "capa_usada": false,
-  "registrado_em": "2026-12-25T02:31:13+00:00"
+  "registrado_em": "2026-12-25T02:47:47+00:00"
  },
  "tentativas": [
+  {
+   "data": "2026-12-24",
+   "horario": "11h43",
+   "episodio": "2026-12-24_1143_futecard_v4",
+   "titulo": "FuteCard",
+   "resultado": "ensaio",
+   "erro": "não publicado: PUBLICAR ligado = True; aprovados no horário = 0",
+   "permalink": null,
+   "capa_usada": false,
+   "registrado_em": "2026-12-25T02:47:47+00:00"
+  },
   {
    "data": "2026-12-24",
    "horario": "11h43",
