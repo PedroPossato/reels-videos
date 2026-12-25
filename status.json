@@ -1,17 +1,28 @@
 {
- "atualizado_em": "2026-12-25T15:57:55+00:00",
+ "atualizado_em": "2026-12-25T22:59:12+00:00",
  "ultima": {
   "data": "2026-12-25",
-  "horario": "11h43",
-  "episodio": "2026-12-25_1143_mais_caros_entregam_v2",
-  "titulo": "Os mais caros entregam?",
+  "horario": "18h47",
+  "episodio": "2026-12-25_1847_tres_circulos_laliga",
+  "titulo": "Só um está nos três",
   "resultado": "publicado",
   "erro": "",
-  "permalink": "https://www.instagram.com/reel/DhYJpnOKB8o/",
+  "permalink": "https://www.instagram.com/reel/DhY53bmBKMt/",
   "capa_usada": true,
-  "registrado_em": "2026-12-25T15:57:55+00:00"
+  "registrado_em": "2026-12-25T22:59:12+00:00"
  },
  "tentativas": [
+  {
+   "data": "2026-12-25",
+   "horario": "18h47",
+   "episodio": "2026-12-25_1847_tres_circulos_laliga",
+   "titulo": "Só um está nos três",
+   "resultado": "publicado",
+   "erro": "",
+   "permalink": "https://www.instagram.com/reel/DhY53bmBKMt/",
+   "capa_usada": true,
+   "registrado_em": "2026-12-25T22:59:12+00:00"
+  },
   {
    "data": "2026-12-25",
    "horario": "11h43",
