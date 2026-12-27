@@ -1,17 +1,28 @@
 {
- "atualizado_em": "2026-12-26T22:58:37+00:00",
+ "atualizado_em": "2026-12-27T14:58:44+00:00",
  "ultima": {
-  "data": "2026-12-26",
-  "horario": "18h47",
-  "episodio": "2026-12-26_1847_so_um_consegue",
-  "titulo": "Só um consegue",
+  "data": "2026-12-27",
+  "horario": "11h43",
+  "episodio": "2026-12-27_1143_united_x_forest",
+  "titulo": "United x Forest",
   "resultado": "publicado",
   "erro": "",
-  "permalink": "https://www.instagram.com/reel/DhbellOJEq0/",
+  "permalink": "https://www.instagram.com/reel/DhdMdzQOuNb/",
   "capa_usada": true,
-  "registrado_em": "2026-12-26T22:58:37+00:00"
+  "registrado_em": "2026-12-27T14:58:44+00:00"
  },
  "tentativas": [
+  {
+   "data": "2026-12-27",
+   "horario": "11h43",
+   "episodio": "2026-12-27_1143_united_x_forest",
+   "titulo": "United x Forest",
+   "resultado": "publicado",
+   "erro": "",
+   "permalink": "https://www.instagram.com/reel/DhdMdzQOuNb/",
+   "capa_usada": true,
+   "registrado_em": "2026-12-27T14:58:44+00:00"
+  },
   {
    "data": "2026-12-26",
    "horario": "18h47",
