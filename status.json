@@ -1,17 +1,28 @@
 {
- "atualizado_em": "2026-12-28T15:58:28+00:00",
+ "atualizado_em": "2026-12-28T22:58:48+00:00",
  "ultima": {
   "data": "2026-12-28",
-  "horario": "11h43",
-  "episodio": "2026-12-28_1143_inter_x_botafogo",
-  "titulo": "Inter x Botafogo",
+  "horario": "18h47",
+  "episodio": "2026-12-28_1847_abaixo_do_esperado",
+  "titulo": "Abaixo do esperado",
   "resultado": "publicado",
   "erro": "",
-  "permalink": "https://www.instagram.com/reel/Dhf4IBMxu7q/",
+  "permalink": "https://www.instagram.com/reel/DhgoNBghB5o/",
   "capa_usada": true,
-  "registrado_em": "2026-12-28T15:58:28+00:00"
+  "registrado_em": "2026-12-28T22:58:48+00:00"
  },
  "tentativas": [
+  {
+   "data": "2026-12-28",
+   "horario": "18h47",
+   "episodio": "2026-12-28_1847_abaixo_do_esperado",
+   "titulo": "Abaixo do esperado",
+   "resultado": "publicado",
+   "erro": "",
+   "permalink": "https://www.instagram.com/reel/DhgoNBghB5o/",
+   "capa_usada": true,
+   "registrado_em": "2026-12-28T22:58:48+00:00"
+  },
   {
    "data": "2026-12-28",
    "horario": "11h43",
