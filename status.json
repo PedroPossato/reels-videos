@@ -1,17 +1,28 @@
 {
- "atualizado_em": "2026-12-31T02:35:01+00:00",
+ "atualizado_em": "2026-12-31T15:59:09+00:00",
  "ultima": {
-  "data": "2026-12-30",
+  "data": "2026-12-31",
   "horario": "11h43",
-  "episodio": "2026-12-30_1143_brasileirao_10_mil_vezes_v2",
-  "titulo": "O Brasileirão 10 mil vezes",
-  "resultado": "ensaio",
-  "erro": "não publicado: PUBLICAR ligado = True; aprovados no horário = 0",
-  "permalink": null,
-  "capa_usada": false,
-  "registrado_em": "2026-12-31T02:35:01+00:00"
+  "episodio": "2026-12-31_1143_futecard_v7",
+  "titulo": "FuteCard",
+  "resultado": "publicado",
+  "erro": "",
+  "permalink": "https://www.instagram.com/reel/DhnmkI-iqIi/",
+  "capa_usada": true,
+  "registrado_em": "2026-12-31T15:59:09+00:00"
  },
  "tentativas": [
+  {
+   "data": "2026-12-31",
+   "horario": "11h43",
+   "episodio": "2026-12-31_1143_futecard_v7",
+   "titulo": "FuteCard",
+   "resultado": "publicado",
+   "erro": "",
+   "permalink": "https://www.instagram.com/reel/DhnmkI-iqIi/",
+   "capa_usada": true,
+   "registrado_em": "2026-12-31T15:59:09+00:00"
+  },
   {
    "data": "2026-12-30",
    "horario": "11h43",
