@@ -1,17 +1,28 @@
 {
- "atualizado_em": "2027-01-01T15:17:46+00:00",
+ "atualizado_em": "2027-01-01T21:53:38+00:00",
  "ultima": {
   "data": "2027-01-01",
-  "horario": "11h43",
-  "episodio": "2027-01-01_1143_lucas_barbosa_x_arias",
-  "titulo": "Reforço ou repetição?",
+  "horario": "18h47",
+  "episodio": "2027-01-01_1847_tres_circulos_times",
+  "titulo": "Só um time está nos três",
   "resultado": "publicado",
   "erro": "",
-  "permalink": "https://www.instagram.com/reel/DhqGngJhokX/",
+  "permalink": "https://www.instagram.com/reel/Dhqz8fQS_We/",
   "capa_usada": true,
-  "registrado_em": "2027-01-01T15:17:46+00:00"
+  "registrado_em": "2027-01-01T21:53:38+00:00"
  },
  "tentativas": [
+  {
+   "data": "2027-01-01",
+   "horario": "18h47",
+   "episodio": "2027-01-01_1847_tres_circulos_times",
+   "titulo": "Só um time está nos três",
+   "resultado": "publicado",
+   "erro": "",
+   "permalink": "https://www.instagram.com/reel/Dhqz8fQS_We/",
+   "capa_usada": true,
+   "registrado_em": "2027-01-01T21:53:38+00:00"
+  },
   {
    "data": "2027-01-01",
    "horario": "11h43",
